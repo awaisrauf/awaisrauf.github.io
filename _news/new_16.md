@@ -6,4 +6,4 @@ inline: true
 selected: false
 ---
 
-I have joined MBZ University of Artificial Intelligence as Research Associate.
+I have joined MBZ University of Artificial Intelligence as a Research Associate.

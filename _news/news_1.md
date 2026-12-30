@@ -5,4 +5,4 @@ inline: true
 selected: false
 ---
 
-Our [Paper](https://dl.acm.org/citation.cfm?id=3136597) got accepted in [ICTD17](https://web.archive.org/web/20190728052404/http://ictd2017.itu.edu.pk/).
+Our [paper](https://dl.acm.org/citation.cfm?id=3136597) was accepted at [ICTD17](https://web.archive.org/web/20190728052404/http://ictd2017.itu.edu.pk/).

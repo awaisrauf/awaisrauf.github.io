@@ -1,6 +1,6 @@
 ---
 layout: talks
-title: 🎙️talks
+title: 🎙️Talks
 permalink: /talks
 category: teaching
 importance: 1

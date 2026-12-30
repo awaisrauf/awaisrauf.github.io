@@ -5,4 +5,4 @@ inline: true
 selected: false
 ---
 
-I have Joined Huawei's Noah's Ark Research Lab as an Assistant Researcher.
+I have joined Huawei's Noah's Ark Research Lab as an Assistant Researcher.

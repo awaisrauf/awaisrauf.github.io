@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 importance: 1
 permalink: /
 description: 
@@ -52,9 +52,17 @@ social: false  # includes social icons at the bottom of the page
         max-width: 45px;
     }
 }
+
+.research-topic {
+    text-decoration: underline;
+    text-decoration-color: rgba(100, 130, 160, 0.45);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    font-weight: 500;
+}
 </style>
 
-I am an Assistant Professor at Queen’s University Belfast in the United Kingdom. Previously, I have worked with [MbZUAI](https://mbzuai.ac.ae), [QMUL](https://qmul.ac.uk), [Sony AI](https://ai.sony) and [Huawei's Noah Ark Lab](https://huggingface.co/huawei-noah), and served as an advisor to [BetterData](https://betterdata.ai).
+I am an Assistant Professor at Queen’s University Belfast in the United Kingdom. Previously, I have worked with [MBZUAI](https://mbzuai.ac.ae), [Sony AI](https://ai.sony) and [Huawei's Noah Ark Lab](https://huggingface.co/huawei-noah).
   <div class="logos-container">
           <div class="company">
             <img src="assets/img/mbzuai.png" alt="" class="logo">
@@ -81,10 +89,13 @@ I am an Assistant Professor at Queen’s University Belfast in the United Kingdo
   <!-- <li> Teaching Assistant for graduate and undergraduate courses, including <a href="https://awaisrauf.github.io/ee512/" class="muted-link">machine learning</a> -->
 <!-- </ul> -->
 
+My research focuses on building intelligent systems that learn efficiently, generalize to new tasks and environments, and operate reliably in the real world. I am particularly interested in efficient adaptation and reasoning in multimodal foundation models, improving their robustness, security, and privacy, and exploring their potential to address societal challenges.
 
-My research focuses on robust intelligent systems, cross-domain model adaptation, multi-modal foundational models, and the broader applications of AI with societal impact. I have published my research in leading AI and computer vision venues, such as NeurIPS ([#1 in AI](https://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=eng_artificialintelligence)), ICCV ([#2 in CV](https://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=eng_computervisionpatternrecognition)), ECCV ([#3 in CV](https://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=eng_computervisionpatternrecognition)), TPAMI ([IF=20.8](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=34)), TNNLS ([IF=10.4](https://cis.ieee.org/publications/t-neural-networks-and-learning-systems)).
 
-I am teaching graduate level course, [AI Engineering](https://awaisrauf.com/ecs8060/), at Queens this summer.
+<!-- My work has been published in leading venues of artificial intelligence, including NeurIPS ([#1 in AI](https://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=eng_artificialintelligence)), ICCV ([#2 in CV](https://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=eng_computervisionpatternrecognition)), ECCV ([#3 in CV](https://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=eng_computervisionpatternrecognition)), EMNLP ([#2 in NLP](https://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=eng_computationallinguistics)), MICCAI ([#4 in Med. Imaging](https://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=med_radiologymedicalimaging)), TPAMI ([IF=20.8](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=34)), and TNNLS ([IF=10.4](https://cis.ieee.org/publications/t-neural-networks-and-learning-systems)).  -->
+My work has been published in leading venues of artificial intelligence, including NeurIPS, ICCV, ECCV, EMNLP, MICCAI, TPAMI, and TNNLS.
+
+I also teach graduate level course, [AI Engineering](https://awaisrauf.com/ecs8060/), at Queens. The 2026 edition received a student rating of 4.6/5, and peer review highlighted its technical depth and strong engagement.
 
 
 
@@ -99,6 +110,6 @@ I am teaching graduate level course, [AI Engineering](https://awaisrauf.com/ecs8
  <!-- Details of my researcher is available here. I regularly contribute as a reviewer for top conferences such as NeurIPS, CVPR, ICLR, ICCV, and AISTATS. -->
  <!-- MICCAI ([#4 in Med. Imaging](https://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=med_radiologymedicalimaging)), COLING ([#5 in Comp. Linguistics](https://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=eng_computationallinguistics)), and WACV ([#9 in CV](https://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=eng_computervisionpatternrecognition)). Details of my researcher is available here.   -->
 
-Additionally, I have won a [national-level ml competition](https://propakistani.pk/2018/08/01/first-ever-election-prediction-contest-in-pakistan-concludes/), received a travel grant to attend [AustMS](https://sites.google.com/view/2022-workshop-bridgingmathstcs), and secured [NVIDIA's GPU grant](https://developer.nvidia.com/academic_gpu_seeding) for research.
+<!-- Additionally, I have won a [national-level ml competition](https://propakistani.pk/2018/08/01/first-ever-election-prediction-contest-in-pakistan-concludes/), received a travel grant to attend [AustMS](https://sites.google.com/view/2022-workshop-bridgingmathstcs), and secured [NVIDIA's GPU grant](https://developer.nvidia.com/academic_gpu_seeding) for research. -->
 
-I enjoy [📖 reading](https://www.goodreads.com/review/list/90419452-awais?page=1&per_page=100&print=true&ref=nav_mybooks&shelf=read&utf8), [🏛 traveling](https://awaisrauf.github.io/travel), 🧑‍💻 coding and 👷🏼‍♂️ building stuff.
+I enjoy [📖 reading](https://www.goodreads.com/review/list/90419452-awais?page=1&per_page=100&print=true&ref=nav_mybooks&shelf=read&utf8), [🏛 traveling](https://awaisrauf.github.io/travel), and 👷🏼‍♂️ building stuff.

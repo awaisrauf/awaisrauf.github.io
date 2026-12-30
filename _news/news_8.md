@@ -5,4 +5,4 @@ inline: true
 selected: false
 ---
 
-I was invited by Dr. [Cihang Xie](https://cihangxie.github.io/) to review workshop on [Adversarial Robustness in the Real World](https://eccv20-adv-workshop.github.io/) at [ECCV](https://eccv2020.eu/) 2020. 
+I was invited by Dr. [Cihang Xie](https://cihangxie.github.io/) to review papers for the workshop on [Adversarial Robustness in the Real World](https://eccv20-adv-workshop.github.io/) at [ECCV](https://eccv2020.eu/) 2020. 

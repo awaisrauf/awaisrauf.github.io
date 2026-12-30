@@ -20,7 +20,9 @@
     <abbr class="badge text-bg-secondary">{{entry.abbr}}</abbr> 
     {% endif %}
   {% endif %}
-  <img class="paper-image" src="/assets/img/publication_preview/{{entry.preview}}" alt="Paper Image">
+  {% if entry.preview %}
+    <img class="paper-image" src="/assets/img/publication_preview/{{entry.preview}}" alt="Paper Image">
+  {% endif %}
 
   </div>
 
@@ -49,7 +51,9 @@
             {% endfor %}
           {% endif %}
           
-          {% if forloop.length == 1 %}
+          {% if author.last == "Rauf" and author.first == "Awais" %}
+            {% if forloop.last and forloop.length > 1 %}and {% endif %}<em>{{ author.first }} {{ author.last }}</em>{% unless forloop.last %},{% endunless %}
+          {% elsif forloop.length == 1 %}
             {% if author_is_self %}
               <em>{{author.last}}, {{author.first}}</em>
             {% else %}
@@ -85,7 +89,9 @@
       {% if entry.type == "article" %}
         <em>{{entry.journal}}</em>
       {% elsif entry.type == "inproceedings" %}
-        <em>In {{entry.booktitle}}</em>
+        <em>In {{entry.booktitle}}</em>,
+      {% elsif entry.howpublished %}
+        <em>{{entry.howpublished}}</em>,
       {% endif %}
       {% if entry.year %}
         {{entry.year}}
